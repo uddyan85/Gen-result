@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>School Management Trav</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+<!-- Navbar -->
+<header class="bg-blue-600 text-white">
+    <div class="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center">
+        <h1 class="text-2xl font-bold">School Management Trav</h1>
+        <nav class="space-x-6 hidden md:block">
+            <a th:href="${'/'}" href="#" class="hover:text-gray-200">Home</a>
+            <a th:href="${'/view-result'}" class="hover:text-gray-200">View Result</a>
+            <a th:href="${'/admin/add-result'}" class="hover:text-gray-200">Add Result</a>
+            <a href="#contact" class="hover:text-gray-200">Contact</a>
+        </nav>
+        <button class="md:hidden">☰</button>
+    </div>
+</header>
+
+<!-- Hero Section -->
+<section class="bg-blue-100">
+    <div class="max-w-7xl mx-auto px-4 py-20 text-center">
+        <h2 class="text-4xl font-bold mb-4">Manage Your School Smartly</h2>
+        <p class="text-lg mb-6">All-in-one platform to manage students, teachers, attendance, and results efficiently.</p>
+        <button class="bg-blue-600 text-white px-6 py-3 rounded-xl hover:bg-blue-700">Get Started</button>
+    </div>
+</section>
+
+<!-- Features -->
+<section id="features" class="py-16">
+    <div class="max-w-7xl mx-auto px-4">
+        <h3 class="text-3xl font-bold text-center mb-10">Features</h3>
+        <div class="grid md:grid-cols-3 gap-8">
+
+            <div class="bg-white p-6 rounded-2xl shadow">
+                <h4 class="text-xl font-semibold mb-2">Student Management</h4>
+                <p>Track student records, attendance, and performance easily.</p>
+            </div>
+
+            <div class="bg-white p-6 rounded-2xl shadow">
+                <h4 class="text-xl font-semibold mb-2">Teacher Dashboard</h4>
+                <p>Manage classes, assignments, and communication in one place.</p>
+            </div>
+
+            <div class="bg-white p-6 rounded-2xl shadow">
+                <h4 class="text-xl font-semibold mb-2">Reports & Analytics</h4>
+                <p>Generate detailed reports and analyze school performance.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- About Section -->
+<section id="about" class="bg-gray-100 py-16">
+    <div class="max-w-7xl mx-auto px-4 text-center">
+        <h3 class="text-3xl font-bold mb-6">About Us</h3>
+        <p class="max-w-2xl mx-auto">School Management Trav is a modern platform designed to simplify school administration with smart digital tools.</p>
+    </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="py-16">
+    <div class="max-w-7xl mx-auto px-4 text-center">
+        <h3 class="text-3xl font-bold mb-6">Contact Us</h3>
+        <p>Email: support@travschool.com</p>
+        <p>Phone: +91 8518xxxx</p>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-blue-600 text-white text-center py-4">
+    <p>© 2026 School Management Trav. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
